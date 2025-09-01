@@ -1,0 +1,98 @@
+﻿@model IEnumerable<RECAUDACION_SERVICIO_AGUA_RIEGO.Models.Entidades.RecaudacionARModel>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Recaudacion Servicio Agua Agrícola (Terreno/Lavadora/Piscina)</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create New</a>
+</p>
+<table class="table table-recaudacionAR">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CatastroBienesModel.ClientesModel.Nombres)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Mes)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Anio)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Precio)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Cantidad)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Monto)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Estado)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Create_At)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Update_At)
+            </th>
+            
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+            <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Id)
+            </td>
+            <td>@Html.DisplayFor(modelItem => item.CatastroBienesModel.ClientesModel.Nombres)</td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Mes)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Anio)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Precio)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Cantidad)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Monto)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Estado)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Create_At)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Update_At)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.isDelete)
+            </td>
+            <td>
+
+                @if (item.Estado != "P")
+                {
+                        <a asp-action="#/" class="" asp-route-id="@item.Id" data-id="@item.Id" name="btn-confirmar-pago">Confirmar Pago</a>
+                }
+                <a asp-action="Details" asp-route-id="@item.Id">Details</a>
+                                
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+
+<script src="~/js/recaudacionAr.js" asp-append-version="true"></script>
+

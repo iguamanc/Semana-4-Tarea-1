@@ -1,0 +1,90 @@
+﻿@model RECAUDACION_SERVICIO_AGUA_RIEGO.Models.Entidades.RecaudacionARModel
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>RecaudacionARModel</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create" name="form-recaudacionAR">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="CatastroBienesModelId" class="control-label"></label>
+                <select asp-for="CatastroBienesModelId" class="form-control" asp-items="ViewBag.CatastroBienesModelId">
+                    <option value="">Seleccciona un Inmueble</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label class="control-label">Cliente</label>
+                <input name="cliente" class="form-control" readonly/>
+            </div>
+            <div class="form-group">
+                <label asp-for="Mes" class="control-label"></label>
+                <input asp-for="Mes" class="form-control" />
+                <span asp-validation-for="Mes" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Anio" class="control-label"></label>
+                <input asp-for="Anio" class="form-control" />
+                <span asp-validation-for="Anio" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Precio" class="control-label"></label>
+                <input asp-for="Precio" class="form-control" />
+                <span asp-validation-for="Precio" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Cantidad" class="control-label"></label>
+                <input asp-for="Cantidad" class="form-control" />
+                <span asp-validation-for="Cantidad" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Monto" class="control-label"></label>
+                <input asp-for="Monto" class="form-control" />
+                <span asp-validation-for="Monto" class="text-danger"></span>
+            </div>
+            <div class="form-group" style="display:none">
+                <label asp-for="Estado" class="control-label"></label>
+                <select asp-for="Estado" class="form-control" required>
+                    <option value="">Seleccione</option>
+                    <option value="EP">En Planilla</option>
+                    <option value="P">Pagado</option>
+                    <option value="M">Mora</option>
+                </select>
+                <span asp-validation-for="Estado" class="text-danger"></span>
+            </div>
+            <div class="form-group" style="display:none">
+                <label asp-for="Create_At" class="control-label"></label>
+                <input asp-for="Create_At" class="form-control" />
+                <span asp-validation-for="Create_At" class="text-danger"></span>
+            </div>
+            <div class="form-group" style="display:none">
+                <label asp-for="Update_At" class="control-label"></label>
+                <input asp-for="Update_At" class="form-control"/>
+                <span asp-validation-for="Update_At" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check" style="display:none">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="isDelete" /> @Html.DisplayNameFor(model => model.isDelete)
+                </label>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
+
+<script src="~/js/recaudacionAr.js" asp-append-version="true"></script>

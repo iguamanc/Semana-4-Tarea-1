@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|c:\\users\\guionista 2\\desktop\\app_web\\semana-4-tarea-1\\recaudacion_servicio_agua_riego\\controllers\\api\\recaudacionarapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|solutionrelative:controllers\\api\\recaudacionarapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|c:\\users\\guionista 2\\desktop\\app_web\\semana-4-tarea-1\\recaudacion_servicio_agua_riego\\wwwroot\\js\\recaudacionar.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|solutionrelative:wwwroot\\js\\recaudacionar.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|c:\\users\\guionista 2\\desktop\\app_web\\semana-4-tarea-1\\recaudacion_servicio_agua_riego\\controllers\\recaudacionarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|solutionrelative:controllers\\recaudacionarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|c:\\users\\guionista 2\\desktop\\app_web\\semana-4-tarea-1\\recaudacion_servicio_agua_riego\\views\\recaudacionar\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|solutionrelative:views\\recaudacionar\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|c:\\users\\guionista 2\\desktop\\app_web\\semana-4-tarea-1\\recaudacion_servicio_agua_riego\\controllers\\api\\catastrobienesapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|solutionrelative:controllers\\api\\catastrobienesapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|c:\\users\\guionista 2\\desktop\\app_web\\semana-4-tarea-1\\recaudacion_servicio_agua_riego\\views\\recaudacionar\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|solutionrelative:views\\recaudacionar\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|c:\\users\\guionista 2\\desktop\\app_web\\semana-4-tarea-1\\recaudacion_servicio_agua_riego\\views\\recaudacionar\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|solutionrelative:views\\recaudacionar\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|c:\\users\\guionista 2\\desktop\\app_web\\semana-4-tarea-1\\recaudacion_servicio_agua_riego\\controllers\\catastrobienescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|solutionrelative:controllers\\catastrobienescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|c:\\users\\guionista 2\\desktop\\app_web\\semana-4-tarea-1\\recaudacion_servicio_agua_riego\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DD7AC7F6-F6E4-4AB8-8654-0FB08263FCA9}|RECAUDACION_SERVICIO_AGUA_RIEGO.csproj|solutionrelative:wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RecaudacionARApiController.cs",
+              "DocumentMoniker": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Controllers\\api\\RecaudacionARApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\api\\RecaudacionARApiController.cs",
+              "ToolTip": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Controllers\\api\\RecaudacionARApiController.cs",
+              "RelativeToolTip": "Controllers\\api\\RecaudacionARApiController.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAwKMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T22:56:17.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Views\\RecaudacionAR\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\RecaudacionAR\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Views\\RecaudacionAR\\Details.cshtml",
+              "RelativeToolTip": "Views\\RecaudacionAR\\Details.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAEsAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T22:06:58.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Views\\RecaudacionAR\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\RecaudacionAR\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Views\\RecaudacionAR\\Index.cshtml",
+              "RelativeToolTip": "Views\\RecaudacionAR\\Index.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAFYAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T20:48:43.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CatastroBienesController.cs",
+              "DocumentMoniker": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Controllers\\CatastroBienesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CatastroBienesController.cs",
+              "ToolTip": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Controllers\\CatastroBienesController.cs",
+              "RelativeToolTip": "Controllers\\CatastroBienesController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T20:39:11.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CatastroBienesApiController.cs",
+              "DocumentMoniker": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Controllers\\api\\CatastroBienesApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\api\\CatastroBienesApiController.cs",
+              "ToolTip": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Controllers\\api\\CatastroBienesApiController.cs",
+              "RelativeToolTip": "Controllers\\api\\CatastroBienesApiController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T20:20:15.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "wwwroot\\js\\site.js",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-31T19:27:14.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "recaudacionAR.js",
+              "DocumentMoniker": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\wwwroot\\js\\recaudacionAR.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\recaudacionAR.js",
+              "ToolTip": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\wwwroot\\js\\recaudacionAR.js",
+              "RelativeToolTip": "wwwroot\\js\\recaudacionAR.js",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAEMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-31T18:34:13.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Views\\RecaudacionAR\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\RecaudacionAR\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Views\\RecaudacionAR\\Create.cshtml",
+              "RelativeToolTip": "Views\\RecaudacionAR\\Create.cshtml",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T18:30:16.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RecaudacionARController.cs",
+              "DocumentMoniker": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Controllers\\RecaudacionARController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RecaudacionARController.cs",
+              "ToolTip": "C:\\Users\\Guionista 2\\Desktop\\APP_WEB\\Semana-4-Tarea-1\\RECAUDACION_SERVICIO_AGUA_RIEGO\\Controllers\\RecaudacionARController.cs",
+              "RelativeToolTip": "Controllers\\RecaudacionARController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T16:33:31.531Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
